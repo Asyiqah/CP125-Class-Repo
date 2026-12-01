@@ -2,6 +2,28 @@
 
 import math
 
+plate = input()
+
+def time_to_minutes(hours, minutes):
+    minutes_parked = ( hours * 60 ) + minutes
+    return minutes_parked
+
+def calculate_parking_fee(minutes_parked):
+    if minutes_parked <= 15:
+        fee = 0
+    else:
+        extra_hours = math.ceil((minutes_parked1 - 60) / 60)
+        fee = 3 + extra_hours1 * 2
+
+    if fee > 20:
+        fee = 20
+    return fee
+
+minutes_parked = time_to_minutes()
+parking_fee = calculate_parking_fee()
+print(f"{plate}: {minutes_parked} min, RM{fee:.2f} ")
+
+
 # Car 1
 plate1 = "WXY 1234"
 entry_hour1 = 8

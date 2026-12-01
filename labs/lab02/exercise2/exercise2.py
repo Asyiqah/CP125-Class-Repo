@@ -1,6 +1,5 @@
 # Lab 02 Exercise 2: Kedai Order
 
-# FUNCTION
 def calculate_discount(price, quantity):
     subtotal = price * quantity
     if subtotal >= 200:
